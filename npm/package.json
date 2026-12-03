@@ -1,0 +1,12 @@
+{
+  "name": "gula-tui",
+  "version": "0.1.0",
+  "description": "Terminal menu sniper for the VIT Chennai Foodpark",
+  "bin": { "gula": "bin/gula.js" },
+  "scripts": { "postinstall": "node install.js" },
+  "files": ["bin", "install.js", "README.md"],
+  "engines": { "node": ">=16" },
+  "os": ["linux", "darwin", "win32", "android"],
+  "repository": { "type": "git", "url": "git+https://github.com/thatDelta/gula.git" },
+  "license": "MIT"
+}
